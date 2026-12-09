@@ -1,0 +1,8 @@
+{
+  "call_absolute_copy_numbers.blacklist_file": "gs://depmap-omics-public-ref/wgs/absolute_copy_number/call_absolute_copy_number/mappability_blacklist_overlap_regions.bed",
+  "call_absolute_copy_numbers.outlier_consensus": 12,
+  "call_absolute_copy_numbers.outlier_window": 17,
+  "call_absolute_copy_numbers.ref_files_tarball": "gs://depmap-omics-private-ref/wgs/absolute_copy_number/ref_files_hg38c.tar.gz",
+  "call_absolute_copy_numbers.use_highest_mut_band": false,
+  "call_absolute_copy_numbers.use_unphased_snps": true
+}

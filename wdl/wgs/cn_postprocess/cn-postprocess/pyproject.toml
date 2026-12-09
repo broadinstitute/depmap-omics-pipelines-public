@@ -1,0 +1,46 @@
+[project]
+name = "cn-postprocess"
+version = "0.1.0"
+description = "Post-process ABSOLUTE 2 outputs: arm/cytoband copy number, CIN, LoH, WGD, aneuploidy, QC"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pandera>=0.22",
+    "typer>=0.12",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.3.0",
+    "matplotlib>=3.11.1",
+    "pandas-stubs>=3.1.0.261029",
+    "pyrefly>=1.5.1",
+    "pytest>=8.3",
+    "ruff>=0.4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["cn_postprocess"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "I",  # isort formatting
+]
+
+[tool.pyrefly]
+project-includes = [
+    "**/*.py*",
+    "**/*.ipynb",
+]
