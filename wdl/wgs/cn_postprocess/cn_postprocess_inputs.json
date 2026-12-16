@@ -1,0 +1,3 @@
+{
+  "cn_postprocess.cytobands": "gs://depmap-omics-public-ref/wgs/absolute_copy_number/cn_postprocess/cytoBand_hg38.txt.gz"
+}
